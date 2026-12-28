@@ -1,0 +1,219 @@
+[
+[
+"walk",
+"07_01",
+0.2,
+null,
+"walks at an easy pace"
+],
+[
+"walk_turn_left",
+"16_18",
+0,
+null,
+"walks and turns the corner to the left"
+],
+[
+"run",
+"02_03",
+0,
+null,
+"runs"
+],
+[
+"run_stop",
+"16_08",
+0,
+null,
+"runs and stops suddenly"
+],
+[
+"turn_round",
+"69_16",
+1.6,
+5.0,
+"turns round on the spot"
+],
+[
+"wait",
+"40_10",
+4.0,
+10.0,
+"stands and waits, shifting weight"
+],
+[
+"sit_down",
+"75_18",
+0,
+1.3,
+"sits down on a high seat"
+],
+[
+"stand_up",
+"75_18",
+1.4,
+null,
+"gets up from a high seat"
+],
+[
+"sit_low",
+"75_17",
+0,
+null,
+"sits on a low seat and gets up again"
+],
+[
+"reach_high",
+"13_10",
+0,
+2.6,
+"reaches up high with both hands"
+],
+[
+"reach_forward",
+"15_06",
+0,
+2.6,
+"leans forward and reaches with both hands"
+],
+[
+"pick_up",
+"64_26",
+1.4,
+null,
+"bends down and picks up a small thing, one leg out behind"
+],
+[
+"squat_pick_up",
+"26_09",
+0,
+3.9,
+"squats down and picks a thing up"
+],
+[
+"pick_up_carry",
+"69_73",
+0,
+8.4,
+"bends, picks up, turns, sets down elsewhere"
+],
+[
+"lift_bag",
+"70_03",
+0,
+2.9,
+"bends and lifts a bag"
+],
+[
+"pull_away",
+"18_04",
+0,
+null,
+"pulls somebody away by the hand, leaning with the whole weight"
+],
+[
+"pull_arm",
+"18_05",
+0,
+null,
+"walks backwards pulling somebody by the arm"
+],
+[
+"held_back",
+"19_04",
+1.0,
+null,
+"is pulled by the hand and resists"
+],
+[
+"pulled_by_arm",
+"19_05",
+0.9,
+null,
+"is pulled by the elbow and digs in"
+],
+[
+"help_up",
+"22_01",
+0,
+6.1,
+"walks up and pulls somebody out of a chair"
+],
+[
+"helped_up",
+"23_01",
+0,
+6.1,
+"sits, takes a hand and is pulled up"
+],
+[
+"shake_hands",
+"18_01",
+0,
+null,
+"walks up and shakes hands"
+],
+[
+"drink",
+"13_09",
+0,
+null,
+"lifts a drink and drinks"
+],
+[
+"laugh",
+"14_18",
+8.3,
+14.5,
+"laughs with the whole body"
+],
+[
+"explain",
+"18_08",
+0,
+8,
+"explains with both hands"
+],
+[
+"argue",
+"18_10",
+0,
+8,
+"argues angrily"
+],
+[
+"argue_back",
+"19_10",
+0,
+8,
+"answers an angry person"
+],
+[
+"bumped",
+"23_12",
+0,
+null,
+"is bumped into and steps to catch the balance"
+],
+[
+"get_up",
+"22_12",
+0,
+1.6,
+"gets up from one knee"
+],
+[
+"unscrew_and_drink",
+"13_07",
+0,
+null,
+"unscrews a cap and drinks"
+],
+[
+"held_back_long",
+"19_04",
+0,
+null,
+"the whole of held_back; its first half second has a fault in the left arm"
+]
+]

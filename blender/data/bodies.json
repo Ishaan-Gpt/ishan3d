@@ -1,0 +1,284 @@
+{
+ "maya": {
+  "sex": 0.03,
+  "age": 25,
+  "height_cm": 168,
+  "muscle": 0.42,
+  "weight": 0.42,
+  "bust": 0.35,
+  "ancestry": {
+   "caucasian": 0.4,
+   "african": 0.25,
+   "asian": 0.35
+  },
+  "sliders": {
+   "head.oval": 0.6,
+   "cheek.bones": 0.35,
+   "chin.width": -0.6,
+   "chin.jaw-drop": -0.2,
+   "chin.height": -0.15,
+   "nose.width1": -0.25,
+   "nose.width3": -0.2,
+   "nose.volume": -0.2,
+   "nose.point": 0.15,
+   "mouth.upperlip-volume": -0.1,
+   "mouth.lowerlip-volume": 0,
+   "mouth.scale-horiz": -0.15,
+   "neck.width": -0.35,
+   "eyebrows.trans": -0.1,
+   "mouth.upperlip-height": 0,
+   "cheek.volume": -0.15,
+   "head.fat": -0.35,
+   "chin.bones": -0.3
+  },
+  "left": {
+   "eyes/eye-height2": 0.1
+  },
+  "right": {
+   "mouth/mouth-angles": 0.12
+  },
+  "eyes": {
+   "size": 1.16
+  },
+  "asymmetry": 0.1
+ },
+ "mid": {
+  "sex": 0.5,
+  "age": 25,
+  "muscle": 0.5,
+  "weight": 0.5,
+  "ancestry": {
+   "caucasian": 1,
+   "african": 1,
+   "asian": 1
+  }
+ },
+ "female": {
+  "sex": 0,
+  "age": 25,
+  "muscle": 0.5,
+  "weight": 0.5,
+  "ancestry": {
+   "caucasian": 1,
+   "african": 1,
+   "asian": 1
+  }
+ },
+ "male": {
+  "sex": 1,
+  "age": 25,
+  "muscle": 0.5,
+  "weight": 0.5,
+  "ancestry": {
+   "caucasian": 1,
+   "african": 1,
+   "asian": 1
+  }
+ },
+ "afr": {
+  "sex": 0,
+  "age": 25,
+  "muscle": 0.5,
+  "weight": 0.5,
+  "ancestry": {
+   "african": 1
+  }
+ },
+ "asi": {
+  "sex": 0,
+  "age": 25,
+  "muscle": 0.5,
+  "weight": 0.5,
+  "ancestry": {
+   "asian": 1
+  }
+ },
+ "cau": {
+  "sex": 0,
+  "age": 25,
+  "muscle": 0.5,
+  "weight": 0.5,
+  "ancestry": {
+   "caucasian": 1
+  }
+ },
+ "old": {
+  "sex": 0.5,
+  "age": 70,
+  "muscle": 0.5,
+  "weight": 0.5,
+  "ancestry": {
+   "caucasian": 1,
+   "african": 1,
+   "asian": 1
+  }
+ },
+ "fat": {
+  "sex": 0.5,
+  "age": 25,
+  "muscle": 0.5,
+  "weight": 1.0,
+  "ancestry": {
+   "caucasian": 1,
+   "african": 1,
+   "asian": 1
+  }
+ },
+ "thin": {
+  "sex": 0.5,
+  "age": 25,
+  "muscle": 0.5,
+  "weight": 0.0,
+  "ancestry": {
+   "caucasian": 1,
+   "african": 1,
+   "asian": 1
+  }
+ },
+ "argyle": {
+  "sex": 1,
+  "age": 29,
+  "tall": 0.6,
+  "muscle": 0.42,
+  "weight": 0.3,
+  "ancestry": {
+   "asian": 0.45,
+   "caucasian": 0.45,
+   "african": 0.1
+  },
+  "sliders": {
+   "neck.width": -0.1,
+   "neck.length": 0.25,
+   "shoulders.width": 0.1
+  }
+ },
+ "bald": {
+  "sex": 1,
+  "age": 54,
+  "tall": 0.38,
+  "muscle": 0.45,
+  "weight": 0.95,
+  "ancestry": {
+   "caucasian": 1
+  },
+  "sliders": {
+   "belly.fat": 0.6,
+   "neck.width": 0.2,
+   "belly.pregnant": 0.42
+  }
+ },
+ "pink": {
+  "sex": 0,
+  "age": 44,
+  "tall": 0.42,
+  "muscle": 0.42,
+  "weight": 0.8,
+  "ancestry": {
+   "african": 1
+  },
+  "sliders": {
+   "hips.width": 0.2,
+   "belly.fat": 0.1
+  }
+ },
+ "cutters": {
+  "sex": 1,
+  "age": 29,
+  "tall": 0.6,
+  "muscle": 0.95,
+  "weight": 0.62,
+  "ancestry": {
+   "asian": 1
+  },
+  "sliders": {
+   "shoulders.width": 0.45,
+   "torso.v_shape": 0.4,
+   "neck.width": 0.45
+  }
+ },
+ "ladder": {
+  "sex": 0.12,
+  "age": 33,
+  "tall": 0.52,
+  "muscle": 0.72,
+  "weight": 0.45,
+  "ancestry": {
+   "caucasian": 1
+  },
+  "sliders": {
+   "shoulders.width": 0.15
+  }
+ },
+ "chief": {
+  "sex": 1,
+  "age": 60,
+  "tall": 0.48,
+  "muscle": 0.55,
+  "weight": 0.66,
+  "ancestry": {
+   "african": 0.7,
+   "caucasian": 0.3
+  },
+  "sliders": {
+   "belly.fat": 0.3,
+   "belly.pregnant": 0.12
+  }
+ },
+ "dev": {
+  "sex": 1,
+  "age": 35,
+  "tall": 0.47,
+  "muscle": 0.42,
+  "weight": 0.48,
+  "ancestry": {
+   "asian": 0.4,
+   "caucasian": 0.6
+  },
+  "sliders": {
+   "neck.width": 0.0,
+   "shoulders.width": 0.1
+  }
+ },
+ "rosa": {
+  "sex": 0,
+  "age": 56,
+  "tall": 0.45,
+  "muscle": 0.45,
+  "weight": 0.86,
+  "ancestry": {
+   "caucasian": 1
+  },
+  "sliders": {
+   "hips.width": 0.15,
+   "belly.fat": 0.25,
+   "shoulders.width": 0.05
+  }
+ },
+ "zuri": {
+  "sex": 0.05,
+  "age": 29,
+  "tall": 0.6,
+  "muscle": 0.58,
+  "weight": 0.4,
+  "ancestry": {
+   "african": 1
+  },
+  "sliders": {
+   "shoulders.width": 0.1,
+   "neck.length": 0.2
+  }
+ },
+ "bell": {
+  "sex": 0,
+  "age": 78,
+  "tall": 0.3,
+  "muscle": 0.35,
+  "weight": 0.52,
+  "ancestry": {
+   "caucasian": 1
+  },
+  "sliders": {
+   "shoulders.width": -0.15
+  }
+ }
+}

@@ -1,0 +1,7 @@
+"""heights and bone lengths of everybody -> HM_WORK/out/sizes.json and a table"""
+import sys; from where import WORK,SRC; from people import *; import json
+JN=[j_['name'] for j_ in json.load(open(WORK+'/mh/meta.json'))['rig']['joints']]; out={}
+for n in sys.argv[1:] or ('maya','argyle','bald','pink','cutters','ladder','chief','dev','rosa','zuri','bell'):
+    v,a,_=shape(PEOPLE[n]); b,J,s=body(n,PEOPLE[n],v); fl=-b[:,2].min(); P=lambda x:J[JN.index(x)]; L=lambda x,y:round(float(np.linalg.norm(P(x)-P(y))),3); eye=[c for c,_ in eyeballs(a)]
+    out[n]=dict(height=round(float(np.ptp(b[:,2])),3),eyes=round(float(np.mean([e[2] for e in eye])+fl),3),neck=round(float(P('neck_01')[2]+fl),3),shoulder=round(float(P('upper_arm_l')[2]+fl),3),hip=round(float(P('thigh_l')[2]+fl),3),knee=round(float(P('shin_l')[2]+fl),3),ankle=round(float(P('foot_l')[2]+fl),3),shoulders_apart=L('upper_arm_l','upper_arm_r'),hips_apart=L('thigh_l','thigh_r'),upper_arm=L('upper_arm_l','forearm_l'),forearm=L('forearm_l','hand_l'),hand=L('hand_l','middle_01_l'),thigh=L('thigh_l','shin_l'),shin=L('shin_l','foot_l'),spine=L('pelvis','neck_01'),head_width=round(float(np.ptp(v[(S['ear']<.05)&(S['mean'][:,2]>.0)][:,0])),3),belly_front=round(float(-b[(np.abs(b[:,2]-P('thigh_l')[2]-.12)<.03)&(np.abs(b[:,0])<.05),1].min()),3))
+json.dump(out,open(WORK+'/out/sizes.json','w'),indent=1); ks=list(next(iter(out.values()))); print('| metres | '+' | '.join(out)+' |\n|'+'---|'*(len(out)+1)); [print(f"| {k.replace('_',' ')} | "+' | '.join(f'{out[n][k]:.3f}' for n in out)+' |') for k in ks]
