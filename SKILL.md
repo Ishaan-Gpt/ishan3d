@@ -1,6 +1,6 @@
 ---
 name: human-mesh
-description: One anatomically correct, fully rigged 3D human that any character is made from by one settings file (realistic in Blender, hand-drawn anime, family film, clean explainer, clay), with real bones and muscles underneath, acting from a simple list of actions, lip-synced offline voices and films with sound. Use it when Ishaan wants a realistic face, a 3D human or character, a person who walks, talks or acts, a character for a YouTube video, a turntable or an anatomy view. Not for editing real footage and not for single pictures from photos.
+description: One anatomically correct, fully rigged 3D human that any character is made from by one settings file (realistic in Blender, hand-drawn anime, family film, clean explainer, clay), with real bones and muscles underneath, acting from a simple list of actions, lip-synced offline voices and films with sound. Use it when the user wants a realistic face, a 3D human or character, a person who walks, talks or acts, a character for a YouTube video, a turntable or an anatomy view. Not for editing real footage and not for single pictures from photos.
 ---
 
 # human-mesh
