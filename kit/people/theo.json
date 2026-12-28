@@ -1,0 +1,227 @@
+{
+ "id": "theo",
+ "kind": "Clean 3D viral-explainer man, late twenties",
+ "body": {
+  "sex": 0.95,
+  "age": 27,
+  "height_cm": 178,
+  "muscle": 0.45,
+  "weight": 0.42,
+  "ancestry": {
+   "caucasian": 1
+  },
+  "expressive": 1.15,
+  "sizes": {
+   "head": 1.16,
+   "hand": 1.08,
+   "foot": 1.06
+  },
+  "lengths": {
+   "neck": 1.02
+  },
+  "thickness": {
+   "fingers": 1.05
+  },
+  "sliders": {
+   "head.oval": 0.2,
+   "cheek.volume": 0.1,
+   "chin.width": -0.25,
+   "nose.scale-horiz": 0.05,
+   "nose.volume": 0.1,
+   "nose.point-width": 0.2,
+   "nose.hump": -0.3,
+   "nose.scale-vert": -0.2,
+   "mouth.scale-horiz": 0.15,
+   "neck.width": -0.35,
+   "eyes.eye-height1": 0.75,
+   "eyes.eye-height2": 0.75,
+   "eyes.eye-height3": 0.75,
+   "ears.ear-scale": 0.25,
+   "eyes.eye-bag": -1
+  },
+  "eyes": {
+   "size": 1.34,
+   "height": 1.08,
+   "tight": 0.3
+  },
+  "asymmetry": 0.02
+ },
+ "look": {
+  "kind": "real",
+  "skin": {
+   "tone": "#e0a889",
+   "lip": "#c07a69",
+   "lipK": 0.75,
+   "scalp": "#6a4a30",
+   "red": 0.9,
+   "pores": 0,
+   "oil": 0.25,
+   "smooth": 1,
+   "under": 0.05,
+   "spots": 0,
+   "beard": 0.05,
+   "makeup": [
+    0,
+    0,
+    0.25,
+    0
+   ],
+   "depth": 0.006
+  },
+  "eyes": {
+   "color": "#4f8fc0",
+   "outer": "#2a5680",
+   "inner": "#a5cfe2",
+   "white": "#efeae4",
+   "iris": 0.5,
+   "pupil": 0.4,
+   "veins": 0,
+   "simple": 0.8
+  },
+  "teeth": "#f0ebe2",
+  "evenTeeth": 1
+ },
+ "hair": {
+  "kind": "strands",
+  "count": 17000,
+  "guides": 300,
+  "seg": 14,
+  "width": 0.12,
+  "root": "#3f2b1c",
+  "tip": "#6e4d32",
+  "vary": 0.3,
+  "length": {
+   "top": 9,
+   "side": 3.2,
+   "back": 3.8,
+   "front": 9
+  },
+  "part": null,
+  "lift": 0.45,
+  "stiff": 0.45,
+  "weight": 0,
+  "layers": 0.6,
+  "tangle": 0.4,
+  "clump": 0.8,
+  "frizz": 0.12,
+  "sweep": [
+   -0.55,
+   0,
+   0.45
+  ],
+  "off": 2,
+  "bias": 1.2,
+  "back": 0.2,
+  "spec": {
+   "white": 0.05,
+   "sharp": 0.15,
+   "color": 0.6,
+   "through": 0.5,
+   "amb": 0.8,
+   "dens": 50
+  }
+ },
+ "brows": {
+  "mode": "band",
+  "root": "#7a5233",
+  "from": [
+   0.012,
+   0.7505
+  ],
+  "peak": [
+   0.034,
+   0.7565
+  ],
+  "to": [
+   0.051,
+   0.75
+  ],
+  "thick": 5.6,
+  "tail": 2.4,
+  "raise": 1.2,
+  "round": 1
+ },
+ "lashes": {
+  "mode": "band",
+  "root": "#3a251a",
+  "thick": 1.6,
+  "wing": 0
+ },
+ "clothes": [
+  {
+   "kind": "shell",
+   "name": "tee",
+   "cover": {
+    "torso": [
+     0.2,
+     9
+    ],
+    "arm": 0.62,
+    "crew": 2,
+    "crewR": 0.062
+   },
+   "ease": 7,
+   "even": 14,
+   "hug": 0.25,
+   "loose": {
+    "torso": 6,
+    "arm": 17
+   },
+   "folds": 1.4,
+   "drape": 1.6,
+   "tone": "#eceae4",
+   "fabric": "cotton",
+   "rough": 0.85,
+   "tuck": 0.36
+  },
+  {
+   "kind": "collar",
+   "name": "teeneck",
+   "profile": [
+    [
+     -0.1,
+     6
+    ],
+    [
+     -0.06,
+     10
+    ],
+    [
+     0.0,
+     12.5
+    ],
+    [
+     0.06,
+     11.5
+    ],
+    [
+     0.04,
+     6
+    ]
+   ],
+   "tilt": 0.55,
+   "tone": "#e4e1da",
+   "fabric": "rib",
+   "scale": 700
+  },
+  {
+   "kind": "dungarees",
+   "tone": "#46688c",
+   "tone2": "#7f9bb8",
+   "wear": 0.1,
+   "leg": 1.97,
+   "over": 12,
+   "on": "tee",
+   "gap": 15,
+   "creases": 1.7
+  },
+  {
+   "kind": "shoes",
+   "tone": "#e9e2d3",
+   "soleTone": "#c9bfae",
+   "sole": 24,
+   "shaft": 0.075
+  }
+ ],
+ "clothRoom": 0.024
+}

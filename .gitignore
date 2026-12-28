@@ -1,0 +1,7 @@
+!*.mp4
+!*.wav
+!*.mp3
+__pycache__/
+kit/base/test.hm.gz
+work/
+kit/out/

@@ -1,0 +1,160 @@
+{
+ "id": "bruno",
+ "kind": "Clay preset: stop-motion clay, a stout man of sixty; movement held on twos",
+ "body": {
+  "sex": 1,
+  "age": 60,
+  "height_cm": 166,
+  "muscle": 0.45,
+  "weight": 0.86,
+  "ancestry": {
+   "caucasian": 0.7,
+   "asian": 0.1,
+   "african": 0.2
+  },
+  "sizes": {
+   "head": 1.34,
+   "hand": 1.24,
+   "foot": 1.18
+  },
+  "thickness": {
+   "fingers": 1.22
+  },
+  "lengths": {
+   "thigh": 0.86,
+   "shin": 0.86,
+   "neck": 0.8
+  },
+  "sliders": {
+   "nose.volume": 0.9,
+   "nose.scale-horiz": 0.6,
+   "nose.scale-depth": 0.4,
+   "chin.width": 0.5,
+   "cheek.volume": 0.6
+  },
+  "eyes": {
+   "size": 1.3,
+   "height": 1.12,
+   "tight": 1
+  },
+  "asymmetry": 0.12
+ },
+ "look": {
+  "kind": "clay",
+  "skin": {
+   "tone": "#d79a72",
+   "lip": "#b8604c",
+   "lipK": 0.5
+  },
+  "eyes": {
+   "color": "#4a3524",
+   "outer": "#33241a",
+   "inner": "#7a5a38",
+   "white": "#efe9dc",
+   "iris": 0.42,
+   "simple": 1,
+   "veins": 0
+  }
+ },
+ "brows": {
+  "mode": "band",
+  "root": "#cfc8ba",
+  "thick": 6.5,
+  "tail": 3.5,
+  "raise": 2.6,
+  "round": true
+ },
+ "lashes": null,
+ "hair": {
+  "kind": "locks",
+  "guides": 90,
+  "seg": 12,
+  "root": "#d8d2c4",
+  "tip": "#e6e0d2",
+  "length": {
+   "top": 5,
+   "side": 5,
+   "back": 6,
+   "front": 5
+  },
+  "lock": 22,
+  "flat": 0.6,
+  "lift": 0.5,
+  "off": 5
+ },
+ "clothes": [
+  {
+   "kind": "shell",
+   "name": "sweater",
+   "cover": {
+    "torso": [
+     0.02,
+     1.05
+    ],
+    "arm": 1.93,
+    "crew": 4,
+    "crewR": 0.062
+   },
+   "ease": 12,
+   "even": 30,
+   "hug": 0.1,
+   "loose": {
+    "torso": 14,
+    "arm": 14
+   },
+   "folds": 1.6,
+   "drape": 2.4,
+   "tone": "#7d8a4e",
+   "tuck": 0.17
+  },
+  {
+   "kind": "collar",
+   "name": "neck",
+   "profile": [
+    [
+     -0.1,
+     9
+    ],
+    [
+     -0.05,
+     15
+    ],
+    [
+     0.02,
+     18
+    ],
+    [
+     0.08,
+     16
+    ],
+    [
+     0.05,
+     9
+    ]
+   ],
+   "tilt": 0.5,
+   "tone": "#6d7943"
+  },
+  {
+   "kind": "trousers",
+   "tone": "#6a4a3a",
+   "loose": {
+    "torso": 14,
+    "leg": 30
+   },
+   "leg": 1.95,
+   "waist": 0.18
+  },
+  {
+   "kind": "shoes",
+   "tone": "#4a3128",
+   "soleTone": "#2f211c",
+   "sole": 24,
+   "shaft": 0.1
+  }
+ ],
+ "mood": {
+  "smile": 0.35
+ },
+ "clothRoom": 0.016
+}

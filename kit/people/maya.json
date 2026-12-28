@@ -1,0 +1,245 @@
+{
+ "id": "maya",
+ "kind": "Photoreal woman, mid twenties",
+ "body": {
+  "sex": 0.03,
+  "age": 25,
+  "height_cm": 168,
+  "muscle": 0.42,
+  "weight": 0.42,
+  "bust": 0.35,
+  "ancestry": {
+   "caucasian": 0.4,
+   "african": 0.25,
+   "asian": 0.35
+  },
+  "sliders": {
+   "head.oval": 0.6,
+   "cheek.bones": 0.35,
+   "chin.width": -0.6,
+   "chin.jaw-drop": -0.2,
+   "chin.height": -0.15,
+   "nose.width1": -0.25,
+   "nose.width3": -0.2,
+   "nose.volume": -0.2,
+   "nose.point": 0.15,
+   "mouth.upperlip-volume": -0.1,
+   "mouth.lowerlip-volume": 0,
+   "mouth.scale-horiz": -0.15,
+   "neck.width": -0.35,
+   "eyebrows.trans": -0.1,
+   "mouth.upperlip-height": 0,
+   "cheek.volume": -0.15,
+   "head.fat": -0.35,
+   "chin.bones": -0.3
+  },
+  "left": {
+   "eyes/eye-height2": 0.1
+  },
+  "right": {
+   "mouth/mouth-angles": 0.12
+  },
+  "eyes": {
+   "size": 1.16
+  },
+  "asymmetry": 0.1
+ },
+ "look": {
+  "kind": "real",
+  "skin": {
+   "tone": "#b98b6e",
+   "lip": "#a5665a",
+   "scalp": "#1c120e",
+   "red": 1.05,
+   "pores": 1,
+   "oil": 1.3,
+   "under": 0.5,
+   "spots": 0.7,
+   "freckles": [
+    0.05,
+    260,
+    0.5
+   ],
+   "makeup": [
+    0.15,
+    0.35,
+    0.75,
+    0
+   ]
+  },
+  "eyes": {
+   "color": "#422915",
+   "outer": "#1c0f08",
+   "inner": "#5d3c1e",
+   "white": "#c4bab1",
+   "iris": 0.47,
+   "pupil": 0.36
+  },
+  "teeth": "#c6b9a4"
+ },
+ "hair": {
+  "kind": "strands",
+  "count": 34000,
+  "guides": 260,
+  "seg": 16,
+  "root": "#15100d",
+  "tip": "#221610",
+  "length": {
+   "top": 48,
+   "side": 48,
+   "back": 50,
+   "front": 47
+  },
+  "part": 0.004,
+  "lift": 0.09,
+  "clump": 0.55,
+  "frizz": 0.18,
+  "cloth": 8,
+  "width": 0.11,
+  "layers": 0.15,
+  "over": [
+   0.02,
+   0.6
+  ],
+  "back": 0.6,
+  "tuck": [
+   0,
+   0
+  ],
+  "spec": {
+   "white": 0.02,
+   "sharp": 0.085,
+   "color": 0.6,
+   "amb": 0.5,
+   "body": 0.14
+  },
+  "clear": 0.45,
+  "partNear": 0.004,
+  "partMore": 0.2,
+  "arc": 1,
+  "faceFree": 0.7
+ },
+ "clothes": [
+  {
+   "kind": "shell",
+   "name": "sweater",
+   "cover": {
+    "torso": [
+     -0.13,
+     1.12
+    ],
+    "arm": 1.93,
+    "neck": 0.3
+   },
+   "ease": 7,
+   "tone": "#4e1219",
+   "fabric": "rib",
+   "hug": 0.1,
+   "even": 18,
+   "tuck": 0.19,
+   "creases": 0.7
+  },
+  {
+   "kind": "collar",
+   "name": "neck",
+   "profile": [
+    [
+     -0.32,
+     6
+    ],
+    [
+     -0.1,
+     7
+    ],
+    [
+     0.05,
+     7
+    ],
+    [
+     0.25,
+     7
+    ],
+    [
+     0.45,
+     7.5
+    ],
+    [
+     0.62,
+     8.5
+    ],
+    [
+     0.68,
+     11
+    ],
+    [
+     0.6,
+     14.5
+    ],
+    [
+     0.4,
+     15
+    ],
+    [
+     0.18,
+     15
+    ],
+    [
+     0.02,
+     15
+    ],
+    [
+     -0.05,
+     13
+    ]
+   ],
+   "tone": "#4e1219",
+   "fabric": "rib",
+   "covers": 0.35
+  },
+  {
+   "kind": "trousers",
+   "tone": "#2b2a2e",
+   "fabric": "wool",
+   "tone2": "#3a383c",
+   "fuzz": 0.2,
+   "creases": 1.9
+  },
+  {
+   "kind": "shoes",
+   "tone": "#241a16",
+   "soleTone": "#17120f"
+  },
+  {
+   "kind": "hoops",
+   "r": 21
+  }
+ ],
+ "brows": {
+  "count": 1500,
+  "thick": 10.5,
+  "tail": 3.2,
+  "len": 8,
+  "width": 0.07,
+  "root": "#20140e",
+  "from": [
+   0.0105,
+   0.7435
+  ],
+  "peak": [
+   0.0345,
+   0.75
+  ],
+  "to": [
+   0.0505,
+   0.7445
+  ],
+  "under": 0.75,
+  "up": 0.7
+ },
+ "lashes": {
+  "upper": 130,
+  "lower": 60,
+  "width": 0.1,
+  "len": 9
+ }
+}

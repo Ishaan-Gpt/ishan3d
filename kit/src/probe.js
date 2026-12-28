@@ -1,0 +1,15 @@
+// A plain studio to look at shapes: used while building and by the checks. No looks here.
+import { loadBase } from './base.js'; import { Shaper } from './shape.js'; import { Renderer } from './render.js'; import { quadsOf, subdivide, apply, triangles, normals } from './topo.js';
+export const STUDIO = { amb: [[.42, .43, .46], [.34, .35, .38], [.62, .64, .68], [.2, .19, .18], [.42, .43, .45], [.3, .31, .33]], key: { dir: [.55, .75, .6], col: [2.7, 2.6, 2.45], size: .12 }, rim: { dir: [-.6, .5, -.7], col: [1.1, 1.15, 1.25], size: .1 }, env: 'vec3 env(vec3 d,float r){vec3 c=amb(d);c+=vec3(1.6)*smoothstep(.55-r*.4,.8+r*.2,dot(d,normalize(vec3(.6,.6,.5))));return c;}', film: { vig: .2, bloom: .04, exp: 1 } };
+export const PLAIN = `void main(){S s;s.alb=vC.rgb;s.n=normalize(gl_FrontFacing?vN:-vN);s.rough=.6;s.a=0.;s.b=.5;s.cav=1.;put(s);}`;
+export async function probe(q) {
+  const base = await loadBase(q.base || 'base/human.hm.gz'), sh = new Shaper(base), c = document.querySelector('canvas'), R = new Renderer(c, +q.w || 960, +q.h || 960); R.surface('plain', PLAIN); const mat = R.mat('plain', 'plain');
+  const parts = q.parts || ['body', 'helper-l-eye', 'helper-r-eye']; const items = []; let list = q.list || [{}];
+  const faces = parts.flatMap(p => quadsOf(base.A['f:' + p])), sub = subdivide(base.nv, faces), tri = triangles(sub.faces);
+  list.forEach((s, k) => { const pos = sh.sliders(s), fine = apply(sub, pos), lo = [9, 9, 9], hi = [-9, -9, -9]; for (let i = 0; i < base.parts.body[1] * 3; i++) { lo[i % 3] = Math.min(lo[i % 3], pos[i]); hi[i % 3] = Math.max(hi[i % 3], pos[i]); }
+    if (q.head) { const e = base.parts['helper-l-eye'][0] * 3; lo[1] = pos[e + 1]; }
+    const row = q.cols ? Math.floor(k / q.cols) : 0, a = (s.turn || 0) * Math.PI / 180, dx = ((q.cols ? k % q.cols : k) - ((q.cols || list.length) - 1) / 2) * (q.gap || 1.2); for (let i = 0; i < fine.length; i += 3) { const x = fine[i], z = fine[i + 2]; fine[i] = x * Math.cos(a) + z * Math.sin(a) + dx; fine[i + 1] -= lo[1] + row * (q.rgap || 0); fine[i + 2] = z * Math.cos(a) - x * Math.sin(a); }
+    let T = tri; if (q.head) { const y0 = q.head === 1 ? -.13 : -q.head, off = -row * (q.rgap || 0); const t = []; for (let i = 0; i < tri.length; i += 3) if (Math.min(fine[tri[i] * 3 + 1], fine[tri[i + 1] * 3 + 1], fine[tri[i + 2] * 3 + 1]) > off + y0 && Math.abs(fine[tri[i] * 3] - dx) < .13) t.push(tri[i], tri[i + 1], tri[i + 2]); T = Uint32Array.from(t); }
+    const n = normals(fine, tri), col = new Uint8Array(sub.n * 4).fill(150), suit = [70, 74, 80]; const y0 = lo[1], hh = hi[1] - lo[1]; for (let i = 0; i < sub.n; i++) { const y = fine[i * 3 + 1] / hh; if (!q.head && y > .08 && y < .82 && Math.abs(fine[i * 3] - dx) < .38) col.set(suit, i * 4); } items.push({ mesh: R.mesh({ n: sub.n, index: T, col, pos: [fine, n] }), surf: 'plain', mat }); });
+  R.frame({ ...STUDIO, items, cam: { eye: q.eye || [0, 1, 4], at: q.at || [0, .9, 0], fov: q.fov || 30 }, bounds: { c: [0, .9, 0], r: q.r || 2 } }, q.N || 8); return { n: sub.n, tris: tri.length / 3 };
+}

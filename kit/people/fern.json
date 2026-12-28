@@ -1,0 +1,294 @@
+{
+ "id": "fern",
+ "kind": "Animated-family-film woman",
+ "body": {
+  "sex": 0.05,
+  "age": 24,
+  "height_cm": 161,
+  "muscle": 0.4,
+  "weight": 0.42,
+  "bust": 0.3,
+  "ancestry": {
+   "caucasian": 1
+  },
+  "expressive": 1.15,
+  "sizes": {
+   "head": 1.26,
+   "hand": 1.06,
+   "foot": 1.08
+  },
+  "lengths": {
+   "neck": 0.92,
+   "thigh": 0.98,
+   "shin": 0.98
+  },
+  "thickness": {
+   "fingers": 1.02
+  },
+  "sliders": {
+   "head.round": 0.5,
+   "cheek.volume": 0.5,
+   "cheek.bones": 0.2,
+   "chin.width": -0.5,
+   "chin.height": -0.35,
+   "chin.jaw-drop": -0.3,
+   "nose.scale-horiz": -0.15,
+   "nose.scale-vert": -0.55,
+   "nose.curve": 0.6,
+   "nose.point": 0.3,
+   "nose.point-width": 0.25,
+   "nose.volume": -0.1,
+   "mouth.scale-horiz": 0.15,
+   "mouth.upperlip-volume": 0.0,
+   "mouth.lowerlip-volume": 0.15,
+   "neck.width": -0.55,
+   "eyes.eye-height1": 0.95,
+   "eyes.eye-height2": 0.95,
+   "eyes.eye-height3": 0.95,
+   "ears.ear-scale": 0.2,
+   "eyes.eye-bag": -1,
+   "mouth.mouth-angles": 0.5
+  },
+  "eyes": {
+   "size": 1.5,
+   "height": 1.1,
+   "width": 0.98,
+   "tight": 0.45
+  },
+  "asymmetry": 0.03
+ },
+ "look": {
+  "kind": "real",
+  "skin": {
+   "tone": "#efb79c",
+   "lip": "#cf6f62",
+   "scalp": "#7d3a1a",
+   "red": 0.95,
+   "pores": 0.12,
+   "oil": 0.35,
+   "smooth": 0.8,
+   "under": 0.05,
+   "spots": 0,
+   "freckles": [
+    0.75,
+    250,
+    0.75
+   ],
+   "makeup": [
+    0.35,
+    0.12,
+    0.5,
+    0
+   ],
+   "blush": "#e06f5c",
+   "depth": 0.007,
+   "through": [
+    1.0,
+    0.34,
+    0.16
+   ],
+   "density": 110
+  },
+  "eyes": {
+   "color": "#3f9a55",
+   "outer": "#1f5a38",
+   "inner": "#a9c95a",
+   "white": "#ece6df",
+   "iris": 0.56,
+   "pupil": 0.42,
+   "veins": 0,
+   "simple": 0.45
+  },
+  "teeth": "#efe8dc",
+  "evenTeeth": 1
+ },
+ "hair": {
+  "kind": "strands",
+  "count": 9500,
+  "guides": 300,
+  "seg": 46,
+  "width": 0.16,
+  "root": "#5f250f",
+  "tip": "#a04c1c",
+  "glint": [
+   1.25,
+   1.15,
+   1.0
+  ],
+  "vary": 0.45,
+  "length": {
+   "top": 19,
+   "side": 21,
+   "back": 23,
+   "front": 16
+  },
+  "part": null,
+  "lift": 0.9,
+  "puff": 0.3,
+  "stiff": 0.5,
+  "weight": 0.25,
+  "layers": 0.8,
+  "clump": 0.97,
+  "frizz": 0.07,
+  "tangle": 0.3,
+  "curl": {
+   "r": 11,
+   "pitch": 40,
+   "from": 0.0,
+   "loose": 0.6
+  },
+  "spec": {
+   "white": 0.05,
+   "sharp": 0.12,
+   "color": 0.8,
+   "through": 0.8,
+   "body": 0.5,
+   "amb": 0.7,
+   "dens": 30
+  },
+  "cloth": 14,
+  "clear": 0.6,
+  "back": -0.2,
+  "bias": 1,
+  "faceFree": 0.96,
+  "faceWide": 1
+ },
+ "brows": {
+  "mode": "hairs",
+  "count": 900,
+  "thick": 10,
+  "tail": 5,
+  "len": 6.5,
+  "width": 0.12,
+  "root": "#6a2c10",
+  "under": 0.8,
+  "from": [
+   0.0125,
+   0.751
+  ],
+  "peak": [
+   0.033,
+   0.755
+  ],
+  "to": [
+   0.0505,
+   0.748
+  ]
+ },
+ "lashes": {
+  "upper": 90,
+  "lower": 26,
+  "len": 9.5,
+  "width": 0.16,
+  "root": "#3a1a0e"
+ },
+ "clothes": [
+  {
+   "kind": "trousers",
+   "tone": "#a9793f",
+   "tone2": "#8d6232",
+   "fabric": "wool",
+   "fuzz": 0.25,
+   "loose": {
+    "torso": 16,
+    "leg": 40,
+    "flare": 0.12
+   },
+   "leg": 1.95,
+   "waist": 0.27,
+   "creases": 1.8
+  },
+  {
+   "kind": "shell",
+   "name": "sweater",
+   "cover": {
+    "torso": [
+     0.0,
+     1.12
+    ],
+    "arm": 1.95,
+    "neck": 0.3
+   },
+   "ease": 11,
+   "even": 18,
+   "hug": 0.15,
+   "loose": {
+    "torso": 15,
+    "arm": 13
+   },
+   "folds": 1.4,
+   "drape": 1.2,
+   "tone": "#1d6f6b",
+   "tone2": "#2d8a80",
+   "fabric": "knit",
+   "scale": 120,
+   "cuff": 0.045,
+   "tuck": 0.27,
+   "creases": 0.8
+  },
+  {
+   "kind": "collar",
+   "name": "neck",
+   "profile": [
+    [
+     -0.34,
+     9
+    ],
+    [
+     -0.12,
+     8
+    ],
+    [
+     0.1,
+     8
+    ],
+    [
+     0.3,
+     8
+    ],
+    [
+     0.46,
+     9.5
+    ],
+    [
+     0.54,
+     13
+    ],
+    [
+     0.5,
+     19
+    ],
+    [
+     0.34,
+     22
+    ],
+    [
+     0.12,
+     22
+    ],
+    [
+     -0.04,
+     20
+    ],
+    [
+     -0.08,
+     15
+    ]
+   ],
+   "tilt": 0.2,
+   "lump": 2,
+   "covers": 0.3,
+   "tone": "#1d6f6b",
+   "tone2": "#2d8a80",
+   "fabric": "knit",
+   "scale": 120
+  },
+  {
+   "kind": "shoes",
+   "tone": "#6b3d22",
+   "soleTone": "#3a2416",
+   "shaft": 0.13
+  }
+ ],
+ "clothRoom": 0.012
+}

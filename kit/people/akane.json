@@ -1,0 +1,219 @@
+{
+ "id": "akane",
+ "kind": "Hand-drawn anime woman",
+ "body": {
+  "sex": 0.0,
+  "age": 23,
+  "height_cm": 169,
+  "muscle": 0.35,
+  "weight": 0.32,
+  "bust": 0.3,
+  "expressive": 1.0,
+  "ancestry": {
+   "caucasian": 0.8,
+   "asian": 0.2,
+   "african": 0
+  },
+  "lengths": {
+   "thigh": 1.07,
+   "shin": 1.1,
+   "neck": 1.05
+  },
+  "sizes": {
+   "head": 1.1,
+   "hand": 0.94,
+   "foot": 0.95
+  },
+  "thickness": {
+   "fingers": 0.86
+  },
+  "sliders": {
+   "head.oval": 0.3,
+   "chin.width": -0.9,
+   "chin.height": -0.55,
+   "chin.jaw-drop": -0.4,
+   "chin.prominent": -0.2,
+   "cheek.bones": -0.3,
+   "nose.scale-horiz": -0.8,
+   "nose.scale-vert": -0.5,
+   "nose.scale-depth": -0.35,
+   "nose.volume": -0.8,
+   "nose.point-width": -0.8,
+   "nose.nostrils-width": -0.8,
+   "nose.flaring": -0.8,
+   "mouth.scale-horiz": -0.35,
+   "mouth.lowerlip-volume": -0.7,
+   "mouth.upperlip-volume": -0.8,
+   "mouth.upperlip-height": -0.6,
+   "mouth.lowerlip-height": -0.5,
+   "neck.width": -0.6,
+   "eyebrows.trans": 0.35,
+   "eyes.eye-height1": 1,
+   "eyes.eye-height2": 1,
+   "eyes.eye-height3": 1,
+   "mouth.mouth-angles": 0.8,
+   "mouth.mouth-cupidsbow": -1
+  },
+  "eyes": {
+   "size": 1.62,
+   "height": 1.28,
+   "width": 0.98,
+   "tight": 1
+  },
+  "asymmetry": 0,
+  "expression": {
+   "smile": 2.0,
+   "grin": 1.2,
+   "frown": 1.7,
+   "speech": 1.25
+  }
+ },
+ "look": {
+  "kind": "cel",
+  "line": "#6e1f35",
+  "skin": {
+   "tone": "#fbe0cc",
+   "shade": "#eeb39f",
+   "lip": "#d98380",
+   "lipK": 0.07,
+   "scalp": "#a34a4c",
+   "blush": "#f5a596",
+   "flush": 1,
+   "edge": 0.16,
+   "crease": 0.0,
+   "rim": "#ffd6a0",
+   "rimK": 0.8
+  },
+  "eyes": {
+   "color": "#3fae78",
+   "outer": "#b6f0a8",
+   "inner": "#0d4b42",
+   "white": "#fffaf4",
+   "iris": 0.6,
+   "pupil": 0.4,
+   "tall": 1.28,
+   "light": [
+    -0.34,
+    0.42
+   ]
+  }
+ },
+ "hair": {
+  "kind": "locks",
+  "count": 0,
+  "guides": 130,
+  "seg": 22,
+  "root": "#bd5f56",
+  "tip": "#b85a55",
+  "shade": "#a34a52",
+  "light": "#e9a183",
+  "ink": "#6e1f35",
+  "rim": "#ffcf98",
+  "rimK": 0.15,
+  "length": {
+   "top": 60,
+   "side": 50,
+   "back": 64,
+   "front": 22
+  },
+  "part": 0.004,
+  "lock": 25,
+  "flat": 0.34,
+  "lift": 0.12,
+  "layers": 0.5,
+  "fringe": {
+   "len": 8,
+   "side": 0.06,
+   "wide": 0.6,
+   "fan": 3
+  },
+  "wind": 1.75,
+  "stiff": 0.25,
+  "off": 6,
+  "cloth": 26,
+  "over": [
+   0.03,
+   0.03
+  ],
+  "clear": 1.6,
+  "flow": 0.28,
+  "spread": 0.3,
+  "orb": 0.85,
+  "inkK": 0.5
+ },
+ "brows": {
+  "mode": "band",
+  "root": "#8c3a42",
+  "from": [
+   0.0135,
+   0.7575
+  ],
+  "peak": [
+   0.031,
+   0.756
+  ],
+  "to": [
+   0.048,
+   0.749
+  ],
+  "thick": 2.4,
+  "tail": 0.8,
+  "raise": 1.2
+ },
+ "lashes": {
+  "mode": "band",
+  "root": "#47121f",
+  "thick": 3.6,
+  "wing": 1.6
+ },
+ "clothes": [
+  {
+   "kind": "trousers",
+   "name": "tights",
+   "ease": 1.5,
+   "folds": 0,
+   "drape": 0,
+   "leg": 1.95,
+   "loose": {
+    "torso": 0,
+    "leg": 0
+   },
+   "tone": "#3b2a3c",
+   "shade": "#281a2c"
+  },
+  {
+   "kind": "coat",
+   "tone": "#d2a56a",
+   "shade": "#a8744f",
+   "belt": "#c0915a",
+   "button": "#7a4a30",
+   "len": 0.62,
+   "creaseLine": 0.55,
+   "rim": "#ffe0a8",
+   "rimK": 0.8
+  },
+  {
+   "kind": "scarf",
+   "tone": "#4f9468",
+   "tone2": "#d9e3b4",
+   "shade": "#2f6452",
+   "len": 0.72,
+   "width": 0.17,
+   "stripe": 6
+  },
+  {
+   "kind": "shoes",
+   "tone": "#7a3b34",
+   "shade": "#51232a",
+   "soleTone": "#3c1c24",
+   "shaft": 0.2
+  }
+ ],
+ "mood": {
+  "smile": 0.25
+ },
+ "mouth": {
+  "thick": 1.7,
+  "low": 1.2
+ }
+}

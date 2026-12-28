@@ -1,0 +1,67 @@
+{
+ "akane1": {
+  "text": "Got you!",
+  "voice": "af_sky",
+  "speed": 1.05
+ },
+ "fern0": {
+  "text": "So, what was it?",
+  "voice": "af_bella",
+  "speed": 1.0
+ },
+ "maya1": {
+  "text": "A bee.",
+  "voice": "af_heart",
+  "speed": 0.92
+ },
+ "maya2": {
+  "text": "Just a very, very round bee.",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "fern1": {
+  "text": "Round? It was this big!",
+  "voice": "af_bella",
+  "speed": 1.05
+ },
+ "fern2": {
+  "text": "Okay. Maybe this big.",
+  "voice": "af_bella",
+  "speed": 0.95
+ },
+ "theo1": {
+  "text": "Oh, hello, little guy.",
+  "voice": "am_puck",
+  "speed": 1.0
+ },
+ "theo2": {
+  "text": "No. No, no, no, no!",
+  "voice": "am_puck",
+  "speed": 1.12
+ },
+ "theo3": {
+  "text": "I'm fine!",
+  "voice": "am_puck",
+  "speed": 1.0
+ },
+ "theo4": {
+  "text": "It's on my nose, isn't it?",
+  "voice": "am_puck",
+  "speed": 0.92
+ },
+ "laugh1": {
+  "text": "Ha ha ha ha ha!",
+  "voice": "af_bella",
+  "speed": 1.25
+ },
+ "laugh2": {
+  "text": "Ha ha ha ha!",
+  "voice": "af_sky",
+  "speed": 1.3
+ },
+ "laugh3": {
+  "text": "Ha ha ha.",
+  "voice": "af_heart",
+  "speed": 1.15
+ }
+}
