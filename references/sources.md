@@ -1,6 +1,6 @@
 # Sources and licences
 
-All of it may be used commercially and passed on. No scans of real people, no game models, nothing from an image generator. Every person is made up and an adult.
+The parts below that come from others may be used commercially and passed on, each under its own terms. No scans of real people, no game models, nothing from an image generator. Every person is made up and an adult.
 
 | What | From | Licence | Used for |
 |---|---|---|---|
@@ -11,7 +11,7 @@ All of it may be used commercially and passed on. No scans of real people, no ga
 | Face shape, skin layout and expressions of the realistic people | [ICT-FaceKit](https://github.com/USC-ICT/ICT-FaceKit), its light version | MIT (`films/licences/ICT-FaceKit-MIT.txt`) | `blender/data/` |
 | 30 recorded moves | CMU Graphics Lab Motion Capture Database, mocap.cs.cmu.edu | free for all uses, may not be resold on its own (`blender/moves/SOURCES.md`) | `blender/moves/` |
 | Letters in the films | Patrick Hand, Inter | SIL Open Font License | `films/` |
-| Everything else: engine, hair, clothes, places, bee, music, sounds | made for this skill, from numbers | | |
+| Everything else: engine, hair, clothes, places, bee, music, sounds | made for this skill, from numbers | code MIT (`LICENSE`), see `README.md` | |
 
 One thing to know: the finished faces of the eleven film people (`blender/data/faces.npz`) were shaped with the help of one measurement, the average difference between women's and men's faces, taken from
 seven heads of Microsoft Rocketbox (MIT). No Rocketbox model, texture or measurement file is in here, and new faces do not use it. More: `films/CREDITS.md`.
