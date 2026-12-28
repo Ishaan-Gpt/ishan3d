@@ -1,7 +1,5 @@
 # The eleven people of the two films
 
-> **Not yet tested from a clean copy.** These tools were run where they were made and work there. A test on an empty machine, following only these pages, is under way; this note goes when it has passed.
-
 Nobody here is a real person. Everybody is made from settings alone, so each picture below comes with the settings and the command that makes that person.
 
 First, once per machine: "Once per machine" in [../references/realistic-people.md](../references/realistic-people.md). `make.py` below is `blender/make.py` in this folder's parent.
@@ -14,7 +12,7 @@ python make.py new YOURNAME --from dev --set seed=77 height=1.80
 
 ## Woman with the nose ring (`maya`)
 
-<img src="maya_film.jpg" width="300">
+<img src="maya_film.jpg" width="300"> <img src="maya.jpg" width="300">
 
 Stuck by the nose: long dark hair, hoops, knitted jumper. All settings: [maya.json](maya.json).
 
@@ -84,7 +82,7 @@ python make.py portrait chief --size 800x1000 --samples 20
 
 ## Man with the pickle jar (`dev`)
 
-<img src="dev_film.jpg" width="300">
+<img src="dev_film.jpg" width="300"> <img src="dev.jpg" width="300">
 
 The last pickle: slim, black hair, full moustache, striped T-shirt. All settings: [dev.json](dev.json).
 
@@ -94,7 +92,7 @@ python make.py portrait dev --size 800x1000 --samples 20
 
 ## Shop owner (`rosa`)
 
-<img src="rosa_film.jpg" width="300">
+<img src="rosa_film.jpg" width="300"> <img src="rosa.jpg" width="300">
 
 The last pickle: mid fifties, grey-brown hair, checked shirt, apron. All settings: [rosa.json](rosa.json).
 
@@ -104,7 +102,7 @@ python make.py portrait rosa --size 800x1000 --samples 20
 
 ## Paramedic (`zuri`)
 
-<img src="zuri_film.jpg" width="300">
+<img src="zuri_film.jpg" width="300"> <img src="zuri.jpg" width="300">
 
 The last pickle: tall and lean, cropped hair, green coat. All settings: [zuri.json](zuri.json).
 
@@ -114,7 +112,7 @@ python make.py portrait zuri --size 800x1000 --samples 20
 
 ## Old lady in the corner (`bell`)
 
-<img src="bell_film.jpg" width="300">
+<img src="bell_film.jpg" width="300"> <img src="bell.jpg" width="300">
 
 The last pickle: white curls, glasses, cable jumper. All settings: [bell.json](bell.json).
 
@@ -131,7 +129,7 @@ python make.py portrait bell --size 800x1000 --samples 20
 | `python make.py portrait NAME --view full` | the whole body |
 | `python make.py build NAME` | the finished person as a Blender file, ready to film |
 
-The first picture of each person is a frame of the film.
+The first picture of each person is a frame of the film. The second is what the command above draws.
 
 The settings the program really reads are in `../blender/src/people.py` and `crew.py`, and the body sliders in `../blender/data/bodies.json`; the `.json` files here are the same settings written out to read and compare. The code that turns them into a person: the table at
 the end of [realistic-people.md](../references/realistic-people.md).

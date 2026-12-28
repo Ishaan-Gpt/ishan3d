@@ -4,6 +4,8 @@ import sys,os,json,subprocess,shutil; from where import WORK,SRC; from lib impor
 n,mv,out,w,h,spp,step=sys.argv[1:8]; a,b=(float(sys.argv[8]),float(sys.argv[9])) if len(sys.argv)>9 else (0,None); lv=sys.argv[10] if len(sys.argv)>10 else 'fast'; step=int(step)
 sys.path.insert(0,os.path.join(os.path.dirname(SRC),'moves')); f=f'{WORK}/out/{n}{"" if lv=="full" else "_"+lv}.blend'; sk=f'{WORK}/rig/{n}_skel.json'; skel.main(f,sk,n)
 import moves; j=json.load(open(WORK+'/mh/bodies.json')).get(PEOPLE[n].get('body','maya'),{}); B=moves.Body(sk,age=j.get('age',30),sex='m' if j.get('sex',0)>.5 else 'f'); T=B.do(mv,start=a,end=b); Z=T.film(n)
+fw=(Z[n+'|G'][:,list(Z[n+'|bones']).index('Hips')]@np.array([0,-1.,0])).mean(0); th=np.arctan2(fw[0],-fw[1]); th=0. if abs(th)<.9 or np.hypot(fw[0],fw[1])<.3 else th; c_,s_=np.cos(-th),np.sin(-th); R_=np.array([[c_,-s_,0],[s_,c_,0],[0,0,1.]])      # recorded facing away: turned to the camera, the move itself unchanged
+Z[n+'|G']=R_@Z[n+'|G']; Z[n+'|P']=Z[n+'|P']@R_.T; T.root=T.root@R_.T; Z[n+'|root']=T.root.astype('f')
 s=reset(); s.view_settings.look='AgX - Medium High Contrast'; p=posing.load(f,n); Q,l,hp=posing.quats(p,Z,n); d=f'{WORK}/out/move_{n}_{mv}'; os.makedirs(d,exist_ok=True)
 for o in p['O']:
     if o.type=='CURVES': o.pass_index=7

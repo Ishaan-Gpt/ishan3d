@@ -28,7 +28,11 @@ def own(j,n):
         base[k]=dict(base[k],**x) if isinstance(x,dict) and isinstance(base.get(k),dict) and k!='outline' else x
     return base
 import glob as _g,os as _o
-for _f in sorted(_g.glob(WORK+'/people/*.json')): _n=_o.path.basename(_f)[:-5]; PEOPLE[_n]=own(json.load(open(_f,encoding='utf8')),_n)
+for _f in sorted(_g.glob(WORK+'/people/*.json')):
+    _n=_o.path.basename(_f)[:-5]
+    try: _j=json.load(open(_f,encoding='utf8'))
+    except ValueError as _e: raise SystemExit(f'{_f}: {_e}\n(numbers need a digit before the point: 0.04, not .04; no comma after the last line)')
+    PEOPLE[_n]=own(_j,_n)
 def coefs(p):
     c=sum(w*(C[k]-mid) for k,w in p['like']); r=np.random.default_rng(p['seed']).normal(size=100); r[30:]*=.7; return c+p['vary']*r+p.get('fem',0)*FEM
 def shape(p):

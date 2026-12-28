@@ -10,9 +10,9 @@ python make.py build nina [--level fast]           -> human-work/out/nina_fast.b
 python make.py moves                               the 30 recorded moves
 python make.py move nina walk [--quick] [--part 0,2] -> human-work/out/nina_walk.mp4
 Painting, eyes and clothes are made when they are missing or their settings changed; --fresh makes them again."""
-import argparse,hashlib,importlib.util,json,os,shutil,subprocess,sys,time
+import argparse,hashlib,importlib.util,json,os,re,shutil,subprocess,sys,time
 from concurrent.futures import ThreadPoolExecutor
-HERE=os.path.dirname(os.path.abspath(__file__)); S=os.path.join(HERE,'src'); sys.path.insert(0,S)
+sys.dont_write_bytecode=True; HERE=os.path.dirname(os.path.abspath(__file__)); S=os.path.join(HERE,'src'); sys.path.insert(0,S)
 NEED=dict(bpy='bpy',numpy='numpy',scipy='scipy',numba='numba',imageio='imageio',PIL='pillow',OpenEXR='openexr')
 def check(show=True):
     miss=[p for m,p in NEED.items() if importlib.util.find_spec(m) is None]; bad=False
@@ -60,10 +60,11 @@ def ready(n,size,fresh=False,look=True):
 def PEOPLE_(n):
     from people import PEOPLE; return PEOPLE[n]
 def value(s):
-    for f in (json.loads,float):      # .1 is a number too
-        try: return f(s)
-        except ValueError: pass
-    return s
+    q=re.sub(r'(?<![\d.\w])(-?)\.(\d)',r'\g<1>0.\2',s.strip())      # .1 is a number too, inside lists as well
+    try: return json.loads(q)
+    except ValueError:
+        if q[:1] in '[{"': sys.exit('--set: cannot read '+s+'\nlists and groups go in single quotes, like  \'hair=[0.012,0.009,0.007]\'  \'hairset={"kind":"bun"}\'')
+        return s
 def new(a):
     from people import PEOPLE
     if a.src not in PEOPLE: sys.exit('--from: one of '+', '.join(PEOPLE))

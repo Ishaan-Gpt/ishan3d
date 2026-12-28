@@ -18,8 +18,6 @@ Two finished films, their scripts, stills and how each was made from script to f
 
 ## Realistic people (the Blender way)
 
-> **Not yet tested from a clean copy.** These tools were run where they were made and work there. A test on an empty machine, following only these pages, is under way; this note goes when it has passed.
-
 Pictures of all eleven finished people, each with its settings and the exact command that makes it: `characters/README.md`. Read `references/realistic-people.md` before the first person: it goes from nothing to a finished one and holds every word.
 
 ```bash
@@ -31,7 +29,7 @@ python <this skill's folder>/blender/make.py check
 ```
 
 ```bash
-python <this skill's folder>/blender/make.py new nina --from zuri --set height=1.68 seed=2041 want/nose_width=.2 skin/melanin=.10
+python <this skill's folder>/blender/make.py new nina --from zuri --set height=1.68 seed=2041 want/nose_width=0.2 skin/melanin=0.10
 ```
 
 ```bash

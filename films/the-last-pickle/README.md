@@ -1,6 +1,6 @@
 # The last pickle: how to make it again
 
-> **Not yet tested from a clean copy.** These tools were run where they were made and work there. A test on an empty machine, following only these pages, is under way; this note goes when it has passed.
+> One picture of this film was drawn again from these files and matches the finished film. The whole film was not drawn again.
 
 33.6 seconds, 720x1280, 30 pictures a second, about 11 seconds a picture on one machine with 4 processors and no graphics card. The film is `the_last_pickle.mp4`, the story
 `SCRIPT.md`; how it came about, step by step: `../HOW_THEY_WERE_MADE.md`.
