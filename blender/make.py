@@ -28,10 +28,12 @@ def mine(n): return f'{W.WORK}/people/{n}.json'
 def bodies(n):
     """the shape under the clothes"""
     J=json.load(open(W.DATA+'/bodies.json'))
-    if os.path.exists(mine(n)):
-        j=json.load(open(mine(n),encoding='utf8')); b=j.get('body')
-        if isinstance(b,dict): J[n]=b
-        if isinstance(b,dict) and b.get('age',25)<18: sys.exit('only adults: age 18 or more')
+    for x in sorted(os.listdir(W.WORK+'/people')):      # everybody of your own, so nobody is forgotten while you work on another
+        if not x.endswith('.json'): continue
+        try: b=json.load(open(f'{W.WORK}/people/{x}',encoding='utf8')).get('body')
+        except ValueError: continue      # people.py says what is wrong with the file
+        if isinstance(b,dict): J[x[:-5]]=b
+        if isinstance(b,dict) and b.get('age',25)<18: sys.exit(x+': only adults: age 18 or more')
     f=f'{W.WORK}/mh/bodies.json'; new=json.dumps(J)
     if os.path.exists(f) and open(f).read()==new and all(os.path.exists(f'{W.WORK}/mh/sh_{k}.f32') for k in J): return
     kit=os.path.join(W.SKILL,'kit'); r=subprocess.run(['node',S+'/bodies.mjs',kit,'-',W.WORK+'/mh'],input=new,text=True,capture_output=True)

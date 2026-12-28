@@ -4,7 +4,7 @@ Nobody here is a real person. Everybody is made from settings alone, so each pic
 
 First, once per machine: "Once per machine" in [../references/realistic-people.md](../references/realistic-people.md). `make.py` below is `blender/make.py` in this folder's parent.
 
-All together: [../show/faces.jpg](../show/faces.jpg). A new person from any of them:
+All together: [../show/portraits.jpg](../show/portraits.jpg), drawn by the commands below, and [../show/faces.jpg](../show/faces.jpg), frames of the films.
 
 ```bash
 python make.py new YOURNAME --from dev --set seed=77 height=1.80
@@ -22,7 +22,7 @@ python make.py portrait maya --size 800x1000 --samples 20
 
 ## Coworker with the chair (`argyle`)
 
-<img src="argyle_film.jpg" width="300">
+<img src="argyle_film.jpg" width="300"> <img src="argyle.jpg" width="300">
 
 Stuck by the nose: tall and thin, black curls, glasses, patterned jumper. All settings: [argyle.json](argyle.json).
 
@@ -32,7 +32,7 @@ python make.py portrait argyle --size 800x1000 --samples 20
 
 ## Coworker in the tie (`bald`)
 
-<img src="bald_film.jpg" width="300">
+<img src="bald_film.jpg" width="300"> <img src="bald.jpg" width="300">
 
 Stuck by the nose: stout, mid fifties, bald, short grey-brown beard. All settings: [bald.json](bald.json).
 
@@ -42,7 +42,7 @@ python make.py portrait bald --size 800x1000 --samples 20
 
 ## Woman with the butter (`pink`)
 
-<img src="pink_film.jpg" width="300">
+<img src="pink_film.jpg" width="300"> <img src="pink.jpg" width="300">
 
 Stuck by the nose: mid forties, round natural hair, pink blazer. All settings: [pink.json](pink.json).
 
@@ -52,7 +52,7 @@ python make.py portrait pink --size 800x1000 --samples 20
 
 ## Firefighter with the cutters (`cutters`)
 
-<img src="cutters_film.jpg" width="300">
+<img src="cutters_film.jpg" width="300"> <img src="cutters.jpg" width="300">
 
 Stuck by the nose: broad and strong, crew cut. All settings: [cutters.json](cutters.json).
 
@@ -62,7 +62,7 @@ python make.py portrait cutters --size 800x1000 --samples 20
 
 ## Firefighter with the ladder (`ladder`)
 
-<img src="ladder_film.jpg" width="300">
+<img src="ladder_film.jpg" width="300"> <img src="ladder.jpg" width="300">
 
 Stuck by the nose: freckles, copper hair tied back. All settings: [ladder.json](ladder.json).
 
@@ -72,7 +72,7 @@ python make.py portrait ladder --size 800x1000 --samples 20
 
 ## Fire chief (`chief`)
 
-<img src="chief_film.jpg" width="300">
+<img src="chief_film.jpg" width="300"> <img src="chief.jpg" width="300">
 
 Stuck by the nose: early sixties, white hair and moustache. All settings: [chief.json](chief.json).
 

@@ -56,7 +56,7 @@ def smoothuv(F,U,it=14):
     return X[inv].reshape(U.shape)
 def settle(Z,g,over='trousers'):
     """the tucked-in end of a top moves with the waistband it is tucked into, so no gap opens when the body bends"""
-    from scipy.spatial import cKDTree; v,w=Z[g+'_v'],Z[g+'_w']; tv,tw=Z[over+'_v'],Z[over+'_w']; zt=tv[:,2].max(); band=tv[:,2]>zt-.012; d,i=cKDTree(tv[band]).query(v,8); k=1/(d+.004)**2; k/=k.sum(1,keepdims=True); wb=(tw[band][i]*k[...,None]).sum(1); s=np.clip((zt+.075-v[:,2])/.070,0,1); s=s*s*(3-2*s); core=np.clip((.09-d[:,0])/.03,0,1); s=(s*core)[:,None]; return (w*(1-s)+wb*s).astype(np.float32)
+    from scipy.spatial import cKDTree; v,w=Z[g+'_v'],Z[g+'_w']; tv,tw=Z[over+'_v'],Z[over+'_w']; zt=tv[:,2].max(); band=tv[:,2]>=min(zt-.012,np.sort(tv[:,2])[-min(60,len(tv))]); d,i=cKDTree(tv[band]).query(v,8); k=1/(d+.004)**2; k/=k.sum(1,keepdims=True); wb=(tw[band][i]*k[...,None]).sum(1); s=np.clip((zt+.075-v[:,2])/.070,0,1); s=s*s*(3-2*s); core=np.clip((.09-d[:,0])/.03,0,1); s=(s*core)[:,None]; return (w*(1-s)+wb*s).astype(np.float32)
 def knuckles(o,arm,b,J,Q):
     """when the fingers close, the knuckles stand out, dips open between them and the cords run back to the wrist"""
     nb=np.zeros_like(b); a_=np.cross(b[Q[:,2]]-b[Q[:,0]],b[Q[:,3]]-b[Q[:,1]]); [np.add.at(nb,Q[:,i],a_) for i in range(4)]; nb/=np.maximum(np.linalg.norm(nb,axis=1,keepdims=True),1e-12); me=o.data; base=np.empty(len(b)*3,np.float32); me.shape_keys.key_blocks[0].data.foreach_get('co',base); base=base.reshape(-1,3)

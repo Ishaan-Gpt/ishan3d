@@ -7,7 +7,7 @@ description: One anatomically correct, fully rigged 3D human that any character 
 
 ## Finished films to look at first
 
-Two finished films, their scripts, stills and how each was made from script to final cut are in `films/` (start with `films/README.md`): *The last pickle* and *Stuck by the nose*. All eleven faces are on one sheet, `show/faces.jpg`. When somebody asks for a face or person "like the pickle film", that is the look they mean.
+Two finished films, their scripts, stills and how each was made from script to final cut are in `films/` (start with `films/README.md`): *The last pickle* and *Stuck by the nose*. All eleven faces are on one sheet, `show/portraits.jpg`; as they look in the films, `show/faces.jpg`. When somebody asks for a face or person "like the pickle film", that is the look they mean.
 
 ## Which way
 
@@ -41,7 +41,7 @@ python <this skill's folder>/blender/make.py portrait nina --quick
 ```
 
 Get the bare face right first (`face`, seconds a round), then skin, hair and clothes (`portrait`, a few minutes). `build` makes the file for filming, `move` puts one of 30 recorded moves on it. Work lands in
-`human-work/` where you are, never in the skill. How a whole film is made: `films/HOW_THEY_WERE_MADE.md`; the code of one: `films/the-last-pickle/README.md`.
+`human-work/` where you are, never in the skill. How a whole film is made: `films/HOW_THEY_WERE_MADE.md`; the code of both: `films/the-last-pickle/README.md` (start new films from this one) and `films/stuck-by-the-nose/README.md`.
 
 ## The browser kit
 
