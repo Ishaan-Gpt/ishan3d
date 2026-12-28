@@ -8,6 +8,10 @@ description: One anatomically correct, fully rigged 3D human that any character 
 One body. Every person is a file in `people/`, every film a file in `films/`. Nothing is a picture: it is all geometry, drawn in the browser
 (WebGL2) or by a hidden browser from Python.
 
+## Finished films to look at first
+
+Two finished films, their scripts, stills and how each was made from script to final cut are in `films/` (start with `films/README.md`): *The last pickle* and *Stuck by the nose*. All eleven faces are on one sheet, `show/faces.jpg`. When somebody asks for a face or person "like the pickle film", that is the look they mean. Those people were made with a newer way than the browser kit below; its tools go into `blender/`.
+
 ## Start
 
 ```bash
@@ -61,6 +65,7 @@ clothes follow the body and have no weight of their own; people do not push or h
 | `checks/` | `node checks/body.mjs`, `move.mjs`, `touch.mjs`: volumes, limits, feet, reach, skin through skin |
 | `build/` | makes `base/` again from the sources; only needed to change the base itself |
 | `references/` | `how-the-rig-works.md`, `settings.md`, `acting.md`, `scores.md`, `sources.md` |
-| `show/` | the film, the clip, the sheets |
+| `films/` | two finished films, stills, scripts, credits, how they were made |
+| `show/` | the film, the clip, the sheets, the faces |
 
 Bones and muscles are CC BY 4.0: whoever publishes something made with them gives the credit in `references/sources.md`.
